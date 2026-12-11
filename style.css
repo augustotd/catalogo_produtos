@@ -1,0 +1,205 @@
+/* Configurações gerais */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #0b1220;
+    color: #e2e8f0;
+    font-family: Arial,sans-serif;
+}
+
+.wrap {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+/* Cabeçalho */
+header {
+    border-bottom: 1px solid #263449;
+    background: #101a2b;
+}
+
+header .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+}
+
+.brand {
+    font-weight: 900;
+    font-size: 23px;
+    color: #38bdf8;
+}
+
+.brand span {
+    color: white;
+    font-size: 15px;
+}
+
+.edition,small {
+    font-size: 11px;
+    letter-spacing: 1.3px;
+    color: #7dd3fc;
+}
+
+.hero {
+    padding: 48px 0 35px;
+    border-bottom: 1px solid #263449;
+}
+
+h1 {
+    font-size: clamp(34px,5vw,58px);
+    line-height: 1.08;
+    margin: 14px 0;
+    color: white;
+}
+
+.hero p {
+    color: #a9b9cd;
+    line-height: 1.5;
+}
+
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 24px 0 15px;
+}
+
+.section span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Grade de produtos */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+    gap: 18px;
+}
+
+/* Cartões de produtos */
+article {
+    overflow: hidden;
+    border: 1px solid #29374d;
+    border-radius: 12px;
+    background: #152033;
+    display: flex;
+    flex-direction: column;
+}
+
+article img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 320/220;
+    object-fit: contain;
+    background: #e8eef6;
+}
+
+.info {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+article h2 {
+    font-size: 18px;
+    margin: 10px 0 0;
+    color: white;
+}
+
+article p {
+    font-size: 14px;
+    color: #b1bfd0;
+    line-height: 1.5;
+    margin: 10px 0 20px;
+}
+
+strong {
+    margin-top: auto;
+    color: #7dd3fc;
+    font-size: 24px;
+}
+
+/* Rodapé */
+footer.wrap {
+    padding-top: 35px;
+    padding-bottom: 35px;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* Layout para celulares */
+@media(max-width:480px) {
+    .wrap {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .products {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .info {
+        padding: 12px;
+    }
+
+    article h2 {
+        font-size: 15px;
+    }
+
+    strong {
+        font-size: 19px;
+    }
+
+    .brand {
+        font-size: 18px;
+    }
+
+    .brand span {
+        font-size: 11px;
+    }
+
+    .edition {
+        font-size: 9px;
+    }
+
+    .hero {
+        padding-top: 30px;
+    }
+
+}
+
+/* Estilos para impressão */
+@media print {
+    body,article,header {
+        background: white;
+        color: black;
+    }
+
+    h1,article h2,.brand span {
+        color: black;
+    }
+
+    article p,strong,small {
+        color: #333;
+    }
+
+    article {
+        break-inside: avoid;
+    }
+
+    .products {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+}

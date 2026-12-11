@@ -1,0 +1,18 @@
+CATÁLOGO OFFLINE — COMO USAR
+Extraia todos os arquivos do ZIP e abra index.html no navegador.
+Para atualizar uma imagem, salve uma foto JPEG na pasta imagens com o mesmo nome do arquivo existente e confirme a substituição. Não é necessário editar HTML ou CSS. Atualize a página (Ctrl+F5).
+Use arquivos JPEG reais com extensão .jpg; não basta renomear um PNG. As imagens iniciais são ilustrações convertidas para JPEG.
+
+MAPA DE IMAGENS:
+produto-01.jpg — Monitor LED 23”
+produto-02.jpg — Teclado gamer RGB
+produto-03.jpg — Mouse gamer
+produto-04.jpg — Headset gamer
+produto-05.jpg — SSD 480 GB
+produto-06.jpg — Memória RAM DDR4 8 GB
+produto-07.jpg — Gabinete gamer
+produto-08.jpg — Fonte 500 W
+produto-09.jpg — Webcam Full HD
+produto-10.jpg — Kit de caixas de som USB
+
+Edite index.html para alterar nomes, descrições e preços; style.css para alterar o visual.
